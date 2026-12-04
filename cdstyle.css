@@ -1,0 +1,15 @@
+  body { 
+    background-image: url("imageset/bg.gif");
+    background-repeat: repeat;
+    font-family: Courier, Calibri;
+    font-size: 15px;
+    color: White;
+  }
+  .middle {
+    width:65%;
+    margin: auto;
+  }
+  section{
+    width:65%;
+    padding-bottom: 5px;
+  }
